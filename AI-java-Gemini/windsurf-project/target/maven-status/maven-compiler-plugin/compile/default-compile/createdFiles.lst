@@ -1,0 +1,4 @@
+com\example\controller\AIController.class
+com\example\controller\HelloController.class
+com\example\service\AIService.class
+com\example\SpringbootAppApplication.class
